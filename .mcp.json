@@ -14,6 +14,43 @@
     "video-analyzer": {
       "command": "npx",
       "args": ["-y", "mcp-video-analyzer@0.12.0"]
+    },
+    "commentkeyword": {
+      "type": "http",
+      "url": "https://commentkeyword.com/connect/mcp"
+    },
+    "prepublish": {
+      "type": "http",
+      "url": "https://mcp.prepublish.ai"
+    },
+    "bangermap": {
+      "command": "npx",
+      "args": ["-y", "bangermap-mcp@1.0.3"],
+      "env": {
+        "YOUTUBE_API_KEY": "${YOUTUBE_API_KEY:-}"
+      }
+    },
+    "youtube": {
+      "command": "uvx",
+      "args": ["youtube-kit@0.8.0", "mcp"]
+    },
+    "clipwise": {
+      "command": "npx",
+      "args": ["-y", "clipwise-mcp-server@1.1.1"],
+      "env": {
+        "CLIPWISE_API_KEY": "${CLIPWISE_API_KEY:-}"
+      }
+    },
+    "transcriptfetch": {
+      "command": "npx",
+      "args": ["-y", "transcriptfetch-mcp@0.3.1"],
+      "env": {
+        "TRANSCRIPTFETCH_API_KEY": "${TRANSCRIPTFETCH_API_KEY:-}"
+      }
+    },
+    "openshorts": {
+      "type": "http",
+      "url": "http://localhost:8000/mcp"
     }
   }
 }
